@@ -1,0 +1,11 @@
+var value = Math.abs(20);
+document.write("Demo Test Value  :  " + value + "<br>");
+
+var value = Math.acos(-1);
+document.write("Demo Test Value  :  " + value + "<br>");
+
+var value = Math.asin(1);
+document.write("Demo Test Value  :  " + value + "<br>");
+
+var value = Math.atan(.5);
+document.write("Demo Test Value  :  " + value + "<br>");
